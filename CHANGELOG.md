@@ -11,4 +11,5 @@
 - `scripts/sync-skills.mjs`, `scripts/validate.mjs`, CI validation.
 - Self-contained knowledge base (`skills/fatality/knowledge/`): code smells, design patterns, frontend patterns, security reference, testing practice. Rules cite `KB:` instead of external links.
 - Validator rejects external URLs in tracked files; source registry kept private in gitignored `sources.local.md`.
+- Original README artwork in `assets/`: banner, five domain cards, score card (SVG).
 - Internal `fatality-maintainer` skill.

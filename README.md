@@ -1,6 +1,10 @@
-# FATALITY
+<p align="center">
+  <img src="assets/banner.svg" alt="FATALITY — No mercy for bad code" width="100%">
+</p>
 
-**NO MERCY FOR BAD CODE.**
+<h1 align="center">FATALITY</h1>
+
+<p align="center"><b>NO MERCY FOR BAD CODE.</b></p>
 
 An aggressive, language-agnostic engineering skill pack for AI coding agents. It hunts technical
 debt, architectural flaws, security risks, performance bottlenecks and testing gaps — and it doesn't
@@ -8,6 +12,18 @@ just find them. Every finding is **proven** (file:line + code + failure scenario
 **smallest fix**, and can be **finished and re-verified** in fix mode.
 
 > Your code deserves no mercy.
+
+## What it hunts
+
+<p align="center">
+  <img src="assets/domain-review.svg" alt="Fatal Code Review: bugs, anti-patterns, leaks, races and maintainability traps" width="32%">
+  <img src="assets/domain-architecture.svg" alt="Fatal Architecture: SOLID, layering, cycles, coupling, wrong abstractions" width="32%">
+  <img src="assets/domain-security.svg" alt="Fatal Security Audit: OWASP risks, injection, auth, secrets, vulnerable dependencies" width="32%">
+</p>
+<p align="center">
+  <img src="assets/domain-performance.svg" alt="Fatal Performance: N+1, waterfalls, bundle size, blocking I/O, bottlenecks" width="32%">
+  <img src="assets/domain-testing.svg" alt="Fatal Testing Audit: coverage gaps, weak and flaky tests, regression risk" width="32%">
+</p>
 
 ## Install
 
@@ -50,18 +66,11 @@ Or just ask: *"roast this codebase"*, *"is this PR safe to merge?"*, *"why is th
 
 ## The Fatality Score
 
-```
-FATALITY REPORT                       CRITICAL — 42/100
+<p align="center">
+  <img src="assets/score-card.svg" alt="Fatality Report, CRITICAL 42/100: Security 53, Architecture 40, Code Quality 35, Performance 60, Testing 25; 3 critical, 7 high, 12 medium, 8 low findings" width="100%">
+</p>
 
-SECURITY      ████████░░  85/100
-ARCHITECTURE  ████░░░░░░  40/100
-CODE QUALITY  ███░░░░░░░  35/100
-PERFORMANCE   ██████░░░░  60/100
-TESTING       ██░░░░░░░░  25/100
-
-Fatalities detected: 3 Critical · 7 High · 12 Medium · 8 Low
-```
-*(illustrative)*
+*Illustrative. 0.25×53 + 0.20×40 + 0.20×35 + 0.15×60 + 0.20×25 = 42.25 → **42**.*
 
 - Each domain starts at 100. Penalties: CRITICAL −25 · HIGH −10 · MEDIUM −4 · LOW −1.
 - Overall = weighted mean: Security 25%, Architecture 20%, Code Quality 20%, Testing 20%, Performance 15%.

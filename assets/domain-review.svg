@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="230" viewBox="0 0 400 230" role="img" aria-labelledby="t d">
+  <title id="t">FATAL CODE REVIEW</title>
+  <desc id="d">Bugs, anti-patterns, leaks, races and maintainability traps.</desc>
+  
+  <defs>
+    <linearGradient id="c-review-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0b10"/>
+      <stop offset="1" stop-color="#17121a"/>
+    </linearGradient>
+    <linearGradient id="c-review-red" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff4d5a"/>
+      <stop offset="1" stop-color="#7f0d18"/>
+    </linearGradient>
+    <filter id="c-review-glow" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect x="1" y="1" width="398" height="228" rx="16" fill="url(#c-review-bg)" stroke="#2b2230" stroke-width="2"/>
+  <rect x="1" y="1" width="8" height="228" rx="4" fill="#e11d2e"/>
+  <text x="372" y="54" text-anchor="end" font-family="Impact, Haettenschweiler, 'Arial Narrow Bold', 'Franklin Gothic Bold', sans-serif" font-size="52" fill="#e11d2e" opacity="0.18">01</text>
+  <g transform="translate(78 84)" filter="url(#c-review-glow)">
+    <circle cx="0" cy="0" r="30" fill="none" stroke="#e11d2e" stroke-width="7"/>
+    <line x1="22" y1="22" x2="46" y2="46" stroke="#e11d2e" stroke-width="10" stroke-linecap="round"/>
+    <path d="M-12 -10 L-20 0 L-12 10 M12 -10 L20 0 L12 10" fill="none" stroke="#f4f1ee" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="140" y="74" font-family="Impact, Haettenschweiler, 'Arial Narrow Bold', 'Franklin Gothic Bold', sans-serif" font-size="25" letter-spacing="1.5" fill="#f4f1ee">FATAL</text>
+  <text x="140" y="104" font-family="Impact, Haettenschweiler, 'Arial Narrow Bold', 'Franklin Gothic Bold', sans-serif" font-size="25" letter-spacing="1.5" fill="#e11d2e">CODE REVIEW</text>
+  <text x="30" y="166" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="16" fill="#f4f1ee">Bugs, anti-patterns, leaks,</text>
+  <text x="30" y="190" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="16" fill="#f4f1ee">races and maintainability traps.</text>
+  <text x="30" y="214" font-family="'Cascadia Code', Consolas, 'SF Mono', Menlo, monospace" font-size="12" fill="#9a93a0">rules: CQ · REV</text>
+</svg>
